@@ -3,7 +3,7 @@
 Besides the general assumptions provided to us in Moodle, we have made other assumptions related to various aspects of the project, like staff, or implementation assumptions. These are:
 
 * **A.1:** The team is formed of 4 skilled people.
-* **A.2:** Rates: 
+* **A.2:** [Rates](https://github.com/Yulius67/ISO-II/blob/master/Images/rates.png) 
 * **A.3:** 40h / week
 * **A.4:** The project begins at 9.11.2017
 * **A.5:** Client/Server architecture
