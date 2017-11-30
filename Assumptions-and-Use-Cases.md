@@ -39,7 +39,8 @@ We have mapped one functional requirement into one use case. They are divided in
 * **CFR.3 - UC.3:** playMusic()
 * **CFR.4 - UC.4:** updatePlaylist()
 
-### Use case diagram
-![]()
+### Use case diagrams
+![Client Use Cases](https://github.com/Yulius67/ISO-II/blob/master/Images/client_uc.png)
+![Server Use Cases](https://github.com/Yulius67/ISO-II/blob/master/Images/server_uc.png)
 
 
