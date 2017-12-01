@@ -1,7 +1,7 @@
 We have developed a Microsoft Project File to properly organize and manage our project.
 
 # Project Task Breakdown
-The total duration of the project is 335 hours taking into account the Iteration 0 and Iteration 13. As we can see the project Cost is broken down and fits the estimation previously performed.
+The total duration of the project is 335 hours taking into account the Iteration 0 and Iteration 13 and the total cost is 14730 €. As we can see the project Cost is broken down and fits the estimation previously performed.
 
 In summary the duration of the project is:
 * Iteration 0: As stated the cost is 1000 € and the duration was estimated as 15 hours
