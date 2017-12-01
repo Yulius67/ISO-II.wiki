@@ -1,1 +1,2 @@
-d
+Due to the nature of standarized document of the Configuration Management Plan it has been embbebed in the Spotif* Project page of our site. (Bottom of Page) Here is a link to it:
+[CMP Link](https://sites.google.com/view/bluewolfsolutions/projects/software-projects/spotif-system)
