@@ -11,10 +11,9 @@ Besides the general assumptions provided to us in Moodle, we have made other ass
 * **A.7:** The same account is used in all devices.
 * **A.8:** Mobile version has the features that the desktop versions has.
 * **A.9:** 2 Types of user: Regular User and Premium User. Out of those, there is a System Administrator. 
-* **A.11:** Missing to do (salary table)
-* **A.12:** Distributed NoSQL Database (for both desktop and mobile versions): Apache Cassandra
-* **A.13:** We will map one Functional Requirement into one Use Case
-* **A.14:** Supported payment methods are credit card (VISA, MasterCard, etc) and PayPal.
+* **A.10:** Distributed NoSQL Database (for both desktop and mobile versions): Apache Cassandra
+* **A.11:** We will map one Functional Requirement into one Use Case
+* **A.12:** Supported payment methods are credit card (VISA, MasterCard, etc) and PayPal.
 
 # Use Cases
 
