@@ -1,11 +1,7 @@
-# Effort Estimation
+# Specification Table
 
-### Server Effort
-
-### Client Effort
+![](https://github.com/Yulius67/ISO-II/blob/master/Images/Specification.PNG)
 
 # Cost Estimation
 
-### Server cost
-
-### Client cost
+![](https://github.com/Yulius67/ISO-II/blob/master/Images/EffortCost.PNG)
