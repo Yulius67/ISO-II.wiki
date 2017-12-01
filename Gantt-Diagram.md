@@ -1,3 +1,3 @@
-#Project Task Breakdown
+##Project Task Breakdown
 
-#Gantt Diagram with Critical Path
+##Gantt Diagram with Critical Path
