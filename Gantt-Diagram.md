@@ -8,6 +8,6 @@ In summary the duration of the project is:
 * Iteration 11: As estimated the duration is 25 hours and the cost is 2000 € as stated.
 
 Only the first iteration has been broken down in order to avoid redundance.
-[](https://github.com/Yulius67/ISO-II/blob/master/Images/TaskBreakDown.PNG)
+![](https://github.com/Yulius67/ISO-II/blob/master/Images/TaskBreakDown.PNG)
 
 # Gantt Diagram with Critical Path
