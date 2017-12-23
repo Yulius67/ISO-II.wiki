@@ -41,4 +41,13 @@ We have mapped one functional requirement into one use case. They are divided in
 ![Client Use Cases](https://github.com/Yulius67/ISO-II/blob/master/Images/client_uc.png)
 ![Server Use Cases](https://github.com/Yulius67/ISO-II/blob/master/Images/server_uc.png)
 
+# Iterations
 
+* **1st it:** Songs management(UC.1, UC.2 & UC.3)
+* **2nd it:** User management(UC.5 & UC.7)
+* **3rd it:** Search(UC.4)
+* **4th it:** Purchase management(UC. 6 & UC.10)
+* **5th it:** Account creation & Login(UC.9)
+* **6th it:** Send message to user(UC.8)
+* **7th it:** Play music(UC.11)
+* **8th it:** Update playlist(UC.12)
