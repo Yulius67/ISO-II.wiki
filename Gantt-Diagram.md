@@ -11,10 +11,10 @@ In summary the duration of the project is:
 
 Only the first iteration has been broken down in order to avoid redundance.
 
-![](https://github.com/Yulius67/ISO-II/blob/master/Images/TaskBreakDown.PNG)
+![](https://github.com/Yulius67/ISO-II/blob/master/Images/TaskBreakDown1.PNG)
 
 # Gantt Diagram with Critical Path
 Next up is the Gantt diagram for this project taking into account the initial and final
 iterations and with the critical path drew.
 
-![](https://github.com/Yulius67/ISO-II/blob/master/Images/GanttChart.PNG)
+![](https://github.com/Yulius67/ISO-II/blob/master/Images/GanttChart1.PNG)
