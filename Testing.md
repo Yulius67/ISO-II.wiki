@@ -1,1 +1,1 @@
-For the Testing phase we have prepared a Test Suit composed of 14 Test Cases. You can find the testing branch and information in the following [link](https://github.com/PabloMoragaN/Spotif-G104/wiki/Testing) 
+For the Testing phase we have prepared a Test Suit composed of 16 Test Cases. You can find the testing branch and information in the following [link](https://github.com/PabloMoragaN/Spotif-G104/wiki/Testing) 
